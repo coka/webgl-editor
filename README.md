@@ -1,3 +1,5 @@
+
+
 # webgl-editor
 
 [![Build Status]
@@ -8,7 +10,7 @@
 
 ### Introduction
 
-This project aims to to make 3D content creation **easy** and **accessible** to
+This project aims to make 3D content creation **easy** and **accessible** to
 everyone by leveraging modern web technologies in order to provide a simplified
 UI for people who are considering working with 3D content as a career or hobby.
 It is heavily inspired by the work of [arodic](https://github.com/arodic).
